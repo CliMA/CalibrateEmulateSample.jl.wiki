@@ -7,7 +7,7 @@
 ### Longer term
 
 ## Latest 5 features / Developments
--
+- (PR #83) EKS bugfix, now runs with runtests.
 -
 -
 -
