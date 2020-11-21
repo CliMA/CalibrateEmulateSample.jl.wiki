@@ -26,17 +26,39 @@ Here we include the data structures we use in the project
 ### ParameterDistribution
     ParameterDistribution(...)
 
+Module contains the additional functions
+
+    set_distribution()
+    get_distribution()
+    sample_distribution()
+    transform_real_to_dist(), 
+    transform_dist_to_real()
+    apply_units_to_real()
+
 ### ProcessedData Storage
     ProcessedData(...)
+    
+Module contains the additional functions
+
+    set_data()
+    get_data()
+    data_mean()
+    data_cov()
 
 ## Calibrate: Interface    
 
 Here we include the interface with the `EnsembleKalmanProcesses.jl` [module](https://github.com/CliMA/EnsembleKalmanProcesses.jl).
+
+    EnsembleKalmanProcessRuns(...)
+
 ### Workflow 1
     ModelInterface(...)
 
-### Both Workflows
-    EnsembleKalmanProcessRuns(...)
+### Workflow 2
+    ModelInterface(...)
+
+
+
 
 ## Emulate: Objects
     GPEmulator(...)
