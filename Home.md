@@ -1,17 +1,25 @@
 # Calibrate-Emulate-Sample 
 
-## Goals
+## Purpose
+Construct a registered (?) package for a black-box (approximate) uncertainty quantification for noisy, expensive and non-differentiable models.
 
-### Short term
- 
+### Short term 
+- Refactor the code into the structure detailed below
+- Interface with EnsembleKalmanProcesses.jl 
+- 
+
 ### Longer term
+- Working with user model instability. (We could also do nothing here, or we could)
+- Public Availability? 
+- Example library from CliMA 
+- 
 
-## Latest 5 features / Developments
-- (PR #83) EKS bugfix, now runs with runtests.
--
--
--
--
+## 5 Latest features / Developments
+1. (PR #83) EKS bugfix, now runs with runtests.
+2. 
+3.
+4.
+5.
 
 ## To do's
 
