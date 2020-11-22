@@ -1,7 +1,7 @@
 # Calibrate-Emulate-Sample 
 
 ## Purpose
-Construct a registered (?) package for a black-box (approximate) uncertainty quantification for noisy, expensive and non-differentiable models.
+Construct a registered (?) package for a black-box uncertainty quantification for parameters in noisy, expensive and non-differentiable models.
 
 ### Short term 
 - Refactor the code into the structure detailed below
