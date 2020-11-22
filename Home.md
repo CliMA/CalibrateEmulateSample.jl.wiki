@@ -5,7 +5,8 @@ Construct a registered (?) package for a black-box (approximate) uncertainty qua
 
 ### Short term 
 - Refactor the code into the structure detailed below
-- Interface with EnsembleKalmanProcesses.jl 
+- Move Calibration to EnsembleKalmanProcesses.jl
+- Interface with EnsembleKalmanProcesses.jl
 - 
 
 ### Longer term
