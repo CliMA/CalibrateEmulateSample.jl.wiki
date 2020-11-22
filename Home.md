@@ -11,8 +11,9 @@ Construct a registered (?) package for a black-box (approximate) uncertainty qua
 ### Longer term
 - Working with user model instability. (We could also do nothing here, I'm not a fan of modifying priors, but perhaps it needs to be done)
 - Public Availability? 
-- Example library from CliMA 
-- 
+- Explore examples from CliMA users to aid development, 
+- Build example use-case library from CliMA applications?)
+- Documentation goals (i recall this good [talk](https://www.youtube.com/watch?v=t4vKPhjcMZg) in particular that Simon referenced a while back on Slack. We could get some flavour from here perhaps to break down the task - or learn from CliMA experience people have )
 
 ## 5 Latest features / Developments
 1. (PR #83) EKS bugfix, now runs with runtests.
