@@ -9,7 +9,7 @@ Construct a registered (?) package for a black-box (approximate) uncertainty qua
 - 
 
 ### Longer term
-- Working with user model instability. (We could also do nothing here, or we could)
+- Working with user model instability. (We could also do nothing here, I'm not a fan of modifying priors, but perhaps it needs to be done)
 - Public Availability? 
 - Example library from CliMA 
 - 
