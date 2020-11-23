@@ -66,18 +66,22 @@ Here we include the interface with the `EnsembleKalmanProcesses.jl` [module](htt
 The object contains `ProcessedData` objects (one for each iteration of EKP performed). 
 
 ### Workflow 1
+
     ModelInterface(...)
 
 ### Workflow 2
+
     ModelInterface(...)
 
 
 
 
-## Emulate: Objects
+## Emulate
+
     GPEmulator(...)
 
-## Sample:
+## Sample
+
     MCMC(...)
 
 ## Visualization:
