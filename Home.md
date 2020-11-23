@@ -30,8 +30,6 @@ Construct a registered (?) package for black-box uncertainty quantification of p
 4.
 5.
 
-## To do's
-
 # Functionality
 
 ## Overall Code structure
