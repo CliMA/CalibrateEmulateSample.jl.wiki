@@ -4,10 +4,10 @@
 Construct a registered (?) package for black-box uncertainty quantification of parameters in noisy, expensive and non-differentiable models.
 
 ### Short term 
-- Refactor the code into the structure detailed below. 
+- Refactor the code into the structure detailed below.
+- Sampling from Joint distributions 
 - Move Calibration to EnsembleKalmanProcesses.jl
 - Interface with EnsembleKalmanProcesses.jl
-- 
 
 ### Longer term
 - Working with user model instability. (We could also do nothing here, I'm not a fan of modifying priors, but perhaps it needs to be done)
