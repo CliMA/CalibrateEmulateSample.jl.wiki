@@ -4,7 +4,7 @@
 Construct a registered (?) package for black-box uncertainty quantification of parameters in noisy, expensive and non-differentiable models.
 
 ### Short term 
-- Refactor the code into the structure detailed below
+- Refactor the code into the structure detailed below. 
 - Move Calibration to EnsembleKalmanProcesses.jl
 - Interface with EnsembleKalmanProcesses.jl
 - 
@@ -16,7 +16,7 @@ Construct a registered (?) package for black-box uncertainty quantification of p
 - Build example use-case library from CliMA applications?)
 - Documentation goals (i recall this good [talk](https://www.youtube.com/watch?v=t4vKPhjcMZg) in particular that Simon referenced a while back on Slack. We could get some flavour from here perhaps to break down the task - or learn from CliMA experience people have )
 
-## 5 Latest features / Developments
+## 5 Latest features / Developments ([writing a good PR](https://medium.com/@hugooodias/the-anatomy-of-a-perfect-pull-request-567382bb6067))
 1. (PR #83) EKS bugfix, now runs with runtests.
 2. 
 3.
@@ -41,7 +41,7 @@ Module contains the additional functions
     set_distribution()
     get_distribution()
     sample_distribution()
-    transform_real_to_dist(), 
+    transform_real_to_dist()
     transform_dist_to_real()
     apply_units_to_real()
 
@@ -52,6 +52,8 @@ Module contains the additional functions
 
     set_data()
     get_data()
+    set_parameters()
+    get_parameters()
     data_mean()
     data_cov()
 
@@ -60,6 +62,8 @@ Module contains the additional functions
 Here we include the interface with the `EnsembleKalmanProcesses.jl` [module](https://github.com/CliMA/EnsembleKalmanProcesses.jl).
 
     EnsembleKalmanProcessRuns(...)
+
+The object contains `ProcessedData` objects (one for each iteration of EKP performed). 
 
 ### Workflow 1
     ModelInterface(...)
