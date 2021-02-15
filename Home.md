@@ -15,20 +15,17 @@ Construct a registered (?) package for black-box uncertainty quantification of p
 - Build example use-case library from CliMA applications?)
 - Documentation goals (i recall this good [talk](https://www.youtube.com/watch?v=t4vKPhjcMZg) in particular that Simon referenced a while back on Slack. We could get some flavour from here perhaps to break down the task - or learn from CliMA experience people have )
 
-### Current Points of action (Assignee), 23 Nov
-1. Refactor: ParameterDistributions (Ollie/Melanie)
-2. Refactor: DataStorage (Jake)
-3. Refactor: Priors to include joint distributions (Ollie/Melanie)
-4. Working Example: Investigate a simple CliMA-based example (Ignacio/Mike) 
-5. Refactor: Move Calibration to EnsembleKalmanProcesses.jl (-)
-6. Refactor:Interface with EnsembleKalmanProcesses.jl (-)
+### Current Points of action (Assignee), 27 Jan
+1. Working Example: Investigate a simple CliMA-based example (Ignacio/Mike)  
+1. Refactor: Move Calibration to EnsembleKalmanProcesses.jl (-)
+1. Refactor:Interface with EnsembleKalmanProcesses.jl (-)
+1. 
 
 ## 5 Latest features / Developments ([writing a good PR](https://medium.com/@hugooodias/the-anatomy-of-a-perfect-pull-request-567382bb6067))
-1. (PR #83) EKS bugfix, now runs with runtests.
-2. 
-3.
-4.
-5.
+1. (PR #104) Adds DataContainers for consistent dimensions, tagline "data are columns"
+1. (PR #101) Adds example for Lorenz96 model, learning periodic forcing function
+1. (PR #100) Adds EKP examples for Loss minimization
+1. (PR #89, #94) Adds ParameterDistributions to deal with priors and posteriors
 
 # Functionality
 
@@ -46,48 +43,49 @@ Module contains the additional functions
     set_distribution()
     get_distribution()
     sample_distribution()
-    transform_real_to_dist()
-    transform_dist_to_real()
-    apply_units_to_real()
+    transform_constrained_to_unconstrained()
+    transform_unconstrained_to_constrained()
+    get_mean()
+    get_cov()
+    batch
+    ...
 
 ### ProcessedData Storage
-    ProcessedData(...)
-    
+    DataContainer(...)
+    PairedDataContainer(...)
+
 Module contains the additional functions
 
     set_data()
     get_data()
-    set_parameters()
-    get_parameters()
-    data_mean()
-    data_cov()
+    get_inputs() (paired data only)
+    get_outputs() (paired data only)
+    size()
+    
 
 ## Calibrate: Interface    
 
 Here we include the interface with the `EnsembleKalmanProcesses.jl` [module](https://github.com/CliMA/EnsembleKalmanProcesses.jl).
 
-    EnsembleKalmanProcessRuns(...)
+    EnsembleKalmanProcess(...)
 
-The object contains `ProcessedData` objects (one for each iteration of EKP performed). 
+We extract input-output pairs `PairedDataContainer` from this object using `get_training_points(...)`
 
 ### Workflow 1
 
-    ModelInterface(...)
+    GModel(...)
 
 ### Workflow 2
 
     ModelInterface(...)
 
-
-
-
 ## Emulate
 
-    GPEmulator(...)
+    GaussianProcessEmulator(...)
 
 ## Sample
 
-    MCMC(...)
+    MarkovChainMonteCarlo(...)
 
 ## Visualization:
 
