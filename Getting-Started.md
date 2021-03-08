@@ -50,7 +50,7 @@ rm EnsembleKalmanProcesses
 add https://github.com/CliMA/EnsembleKalmanProcesses.jl
 <Backspace>
 ```
-Then go to the example directory, open the REPL and perform the following
+This will be sufficient to compile the package. If running examples, now go to the example directory, open the REPL and perform the following
 ```
 ]
 rm EnsembleKalmanProcesses
