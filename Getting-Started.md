@@ -16,6 +16,8 @@ Then instantiate the package with the package manager
 instantiate
 <Backspace>
 ```
+If this throws errors, see the troubleshooting below
+
 ### Testing the package
 We have a test suite to make sure the package is correctly configured. To run the suite, open the julia REPL and type:
 ```
