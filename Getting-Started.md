@@ -34,14 +34,31 @@ instantiate the example packages/dependencies with
 instantiate
 <Backspace>
 ```
-If you are developing, or have an `CalibrateEmulateSample` error instantiating, you may wish to change the `CalibrateEmulateSample` package to a local development package 
-```
-]
-rm CalibrateEmulateSample
-dev /path/to/CalibrateEmulateSample.jl/
-<Backspace>
-```
 To run an example one can then use 
 ```
 include("XYZ_example.jl")
 ```
+
+### Troubleshooting package management
+
+There is a heavy dependency on the package `EnsembleKalmanProcesses`, which is also being developed. This may well lead to error instantiating, if this happens, one should redownload the packages as follows. Open the REPL in the base directory
+```
+]
+rm EnsembleKalmanProcesses
+add https://github.com/CliMA/EnsembleKalmanProcesses.jl
+<Backspace>
+```
+Then go to the example directory, open the REPL and perform the following
+```
+]
+rm EnsembleKalmanProcesses
+add https://github.com/CliMA/EnsembleKalmanProcesses.jl
+rm CalibrateEmulateSample
+add https://github.com/CliMA/CalibrateEmulateSample.jl
+<Backspace>
+```
+You can add the `CalibrateEmulateSample` package to your local development etc.
+```
+dev /path/to/CalibrateEmulateSample.jl/
+```
+
