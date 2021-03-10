@@ -1,5 +1,5 @@
 ## Overall Code structure
-[Mind-map](https://miro.com/welcomeonboard/j4n8NPSihwQ3X7wjEH7kkitUi6I9deUa5veFV15dCndrTNRZkczGGyIviVjnuAhZ) form of project.
+[Mind-map](https://miro.com/app/board/o9J_kkm8OGU=/) form of project.
 
 ## Data Structures
 
