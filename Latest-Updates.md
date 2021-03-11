@@ -5,7 +5,7 @@
 - Improve robustness of `CalibrateEmulateSample.jl`
 - Boost the vizualization packages
 - Explore new examples with new users (currently from CliMA)
-- Build example use-case library from CliMA applications?)
+- Build example use-case library (from CliMA applications?)
 
 ### Longer term
 - Working with user model instability. (We could also do nothing here, I'm not a fan of modifying priors, but perhaps it needs to be done)
